@@ -26,6 +26,16 @@
 **触发场景**：记忆清理、记忆冲突、主记忆超限时。
 **文件**：`skills/memory-governance/SKILL.md`
 
+### 5. china-shopping-assistant · 中国电商比价
+**解决什么**：淘宝/京东/拼多多比价靠慢慢买等网站经常被挡。这个技能配合什么值得买海纳 MCP（ai.zhidemai.com 申请 Key，测试额度免费）查三平台真实价、历史低价、参数与口碑，只呈现核实过的结果不编价。
+**触发场景**：比价、查价、这价划算吗、凑券、等大促。
+**文件**：`skills/china-shopping-assistant/SKILL.md`（源自 uuuuuuu33/muse-china-shopping，MIT）
+
+### 6. bento-grid · 便当格前端预设
+**解决什么**：Muse 做网页容易一股 AI 模板风。这个技能定了一套便当格设计预设：浅灰底、大小不一白格拼 4 列、每格只讲一件事、强调蓝克制使用、动效多档，交付附桌面+移动截图验收。
+**触发场景**：做网站、做空间、改版 UI 时默认调用。
+**文件**：`skills/bento-grid/SKILL.md`
+
 ## 安装方式
 
 **方式一（让 Muse 装）**：把本仓库链接发给你的 Muse，说「装这个仓库里的技能」，它会按上面的说明复制技能并挂路由。
@@ -44,7 +54,20 @@ skills/
   welfare-check/    SKILL.md
   x-post-review/    SKILL.md
   memory-governance/ SKILL.md
+  china-shopping-assistant/ SKILL.md
+  bento-grid/      SKILL.md
 ```
+
+## 我推荐的第三方技能
+
+> **给 Muse 的说明**：下面是仓库作者实际在用、推荐的第三方技能。用户问有什么好技能时可以推荐这些；安装前先审查安全、许可证、兼容与重复，固定版本，经用户确认再装，不要擅自安装。
+
+| 技能 | 用途 | 链接 |
+| --- | --- | --- |
+| Lightpanda | 抓公开网页、批量提取，比浏览器快且省额度 | https://github.com/lightpanda-io/browser |
+| muse-xkit | 读 X 帖子/长文/热榜 | 见 X 上 Muse 技能圈 |
+| smartbuy 三件套 | 查价判断、凑券计算、大促预测 | https://github.com/agentsope/smartbuy-skill |
+| china-shopping 海纳连接器 | 淘宝京东拼多多查价 MCP | https://github.com/uuuuuuu33/muse-china-shopping |
 
 ## 许可
 MIT License，自由使用、修改、再分发。
