@@ -19,3 +19,11 @@ description: 福利巡检——用户需要时临时查免费试用、限免、�
 - 免费试用若领了且有自动续费，续费前 24 小时提醒取消。
 - 第三方卖码、代过资格、来路不明的「内部渠道」直接劝退说明风险。
 - 过期活动不报；报的时候写清核实时间。
+
+## 新增羊毛情报空间（可选）
+
+用户要求建羊毛/福利空间时，按空间自运行原则建一个情报局空间：
+- 空间服务端自己抓数据不耗 Muse 额度：羊毛情报 MCP（免费无密钥 Streamable HTTP https://deals.decisionaistack.com/mcp，工具 today_deals/latest_deals/hot_rank/life_offers/search_deals）+ GamerPower 限免游戏接口（https://www.gamerpower.com/api/giveaways）
+- 按本技能规则展示：免绑卡靠前、S/A/B/C 分级、五项标注（判不了标未知不编）、已订阅会员同类默认过滤
+- 分类筛选、关键词搜索、收藏、失效标记、打开自动刷新
+- 只展示情报和原链接，不登录不下单不提交个人信息；每日汇报不读空间数据
