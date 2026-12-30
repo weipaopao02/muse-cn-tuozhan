@@ -44,6 +44,13 @@ cp -r muse-cn-tuozhan/skills/* ~/workspace/custom-skills/
 ```
 Then add the trigger lines to your AGENTS.md routing table.
 
+## Space instructions (copy & paste)
+
+Two spaces I use daily; instructions live in `spaces/`. Open a link, copy the whole block, send it to your Muse:
+
+- [Price comparison](spaces/san-ping-tai-bi-jia.md) — paste a Taobao/JD/Pinduoduo share text, auto price check via Haina, buy-or-wait judgment, price tracking (instruction in Chinese)
+- [Deals hub](spaces/yang-mao-qing-bao-ju.md) — self-fetching deals and Epic/Steam free games, graded and labeled (instruction in Chinese)
+
 ## Recommended third-party skills
 
 > **Note for Muse**: These are third-party skills the repo author actually uses and recommends. You may recommend them when the user asks for good skills; before installing, review security, license, compatibility and overlap, pin a version, and get user confirmation. Never install unilaterally.
