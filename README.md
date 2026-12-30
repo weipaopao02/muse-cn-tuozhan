@@ -58,7 +58,19 @@ skills/
   memory-governance/ SKILL.md
   china-shopping-assistant/ SKILL.md
   bento-grid/      SKILL.md
+spaces/
+  san-ping-tai-bi-jia.md   三平台比价空间指令
+  yang-mao-qing-bao-ju.md  羊毛情报局空间指令
 ```
+
+## 空间指令（一键复制）
+
+我自己在用的两个空间，指令单独放在 `spaces/` 里。点开链接复制整段发给你的 Muse，它就照着建：
+
+- [三平台比价](spaces/san-ping-tai-bi-jia.md) — 粘贴分享文案自动查淘宝/京东/拼多多价，海纳自动查价、判断该不该买、追踪降价
+- [羊毛情报局](spaces/yang-mao-qing-bao-ju.md) — 空间自抓优惠线报与 Epic/Steam 限免，分级标注、免绑卡靠前
+
+> **给 Muse 的说明**：用户把空间指令发给你时，按指令建空间，遵守 space-self-run（空间自运行不耗额度）和 bento-grid（便当格预设）两个技能；需要用户填的 Key（海纳）在空间设置里填，不要在聊天里索要。
 
 ## 我推荐的第三方技能
 
