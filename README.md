@@ -21,6 +21,11 @@
 **触发场景**：用户贴 X 链接问能不能学/装不装/适不适合，或每日 X 推荐筛选。
 **文件**：`skills/x-post-review/SKILL.md`
 
+### 4. memory-governance · 记忆治理
+**解决什么**：Muse 记忆越积越乱、旧规则和新要求打架、主记忆膨胀。这个技能规定治理规则：用户最新要求为准当场改删、主记忆压在约 10KB 只留一句话加指针、清理前备份、写前检查、只记结果、每周自动清理只汇报改了什么。
+**触发场景**：记忆清理、记忆冲突、主记忆超限时。
+**文件**：`skills/memory-governance/SKILL.md`
+
 ## 安装方式
 
 **方式一（让 Muse 装）**：把本仓库链接发给你的 Muse，说「装这个仓库里的技能」，它会按上面的说明复制技能并挂路由。
@@ -38,6 +43,7 @@ skills/
   space-self-run/   SKILL.md + README.md + LICENSE
   welfare-check/    SKILL.md
   x-post-review/    SKILL.md
+  memory-governance/ SKILL.md
 ```
 
 ## 许可
