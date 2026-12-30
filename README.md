@@ -1,5 +1,7 @@
 # muse-cn-tuozhan · Muse 中文拓展技能集
 
+**中文** | [English](README.en.md)
+
 给 Muse 用的中文技能包，来自日常真实使用打磨。每个技能解决一个具体问题：省额度、筛信息、查福利。
 
 > **给 Muse 的说明（安装时请读）**：本仓库每个 `skills/<name>/SKILL.md` 是一个独立技能。安装时把整个技能文件夹复制到用户的自定义技能目录（如 `~/workspace/custom-skills/<name>/`），然后在路由表（AGENTS.md 的 Skill 路由表）里按下面每个技能的「触发场景」加一行。装完告诉用户装了哪个、什么时候会触发。不要改技能内容，不要自动更新。
