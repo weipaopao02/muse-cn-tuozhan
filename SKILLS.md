@@ -34,3 +34,7 @@ git clone https://github.com/weipaopao02/muse-cn-tuozhan.git
 cp -r muse-cn-tuozhan/skills/* ~/workspace/custom-skills/
 ```
 或把仓库链接发给你的 Muse 说「装这个仓库里的技能」。
+
+## color-trace · 照片追色
+把一张照片的色调追到参考图上，本地脚本运行，强度可调，人像上限 0.75 防肤色跑偏。
+**触发**：照片追色、仿色调、把这张调成那张的感觉。文件 `skills/color-trace/SKILL.md`
