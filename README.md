@@ -15,8 +15,8 @@
 ```
 SKILLS.md   技能分享文档
 SPACES.md   空间指令分享文档
-skills/     六个技能（每个文件夹一个 SKILL.md）
-spaces/     空间指令（可整段复制）
+skills/     八个技能（每个文件夹一个 SKILL.md）
+spaces/     三个空间指令（可整段复制）
 ```
 
 ## 许可
