@@ -11,3 +11,6 @@
 [指令链接](spaces/yang-mao-qing-bao-ju.md) — 空间服务端自抓优惠线报与 Epic/Steam 限免游戏，S/A/B/C 分级、五项标注、免绑卡靠前，打开自动刷新。
 
 > **给 Muse 的说明**：用户把空间指令发给你时，按指令建空间，遵守 space-self-run（空间自运行不耗额度）和 bento-grid（便当格预设）；需要用户填的 Key（海纳）在空间设置里填，不要在聊天里索要。
+
+## 技能与 GitHub 仓库
+技能库盘点、GitHub 看板、每月推荐更新，推荐页一键复制处理指令。文件 `spaces/ji-neng-guan-li-zhong-xin.md`
